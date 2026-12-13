@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Northglass">
+  <rect width="64" height="64" rx="18" fill="#0e1728"/>
+  <path fill="#7ee0ff" d="M15 49V15h8.2l17.8 23.4V15H49v34h-8.2L23 25.6V49H15z"/>
+  <path fill="#d7f6ff" d="M40.8 15H49v11.6L40.8 15z"/>
+  <path fill="#f0b429" d="M48.2 8.2l1.15 2.7 2.7 1.15-2.7 1.15-1.15 2.7-1.15-2.7-2.7-1.15 2.7-1.15z"/>
+</svg>

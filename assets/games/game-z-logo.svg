@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Game Z">
+  <rect width="64" height="64" rx="16" fill="#102033"/>
+  <path d="M16 18h32L28 32h20L16 46" fill="none" stroke="#7ee0ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

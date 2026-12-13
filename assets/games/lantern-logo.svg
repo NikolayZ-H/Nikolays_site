@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lantern Circuit">
+  <rect width="64" height="64" rx="16" fill="#161018"/>
+  <rect x="26" y="14" width="12" height="6" rx="2" fill="#c9a27a"/>
+  <path d="M22 22h20l-3 24H25l-3-24z" fill="#f0b429"/>
+  <rect x="28" y="46" width="8" height="6" rx="1" fill="#7ee0ff"/>
+</svg>
