@@ -425,3 +425,36 @@ h2 {
     animation: none !important;
   }
 }
+
+
+.language-toggle {
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.45rem 0.8rem;
+  background: rgba(126, 224, 255, 0.08);
+  color: var(--cyan);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.language-toggle:hover {
+  background: rgba(126, 224, 255, 0.16);
+}
+
+.site-header {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 720px) {
+  .site-header {
+    flex-wrap: nowrap;
+  }
+
+  .language-toggle {
+    margin-left: auto;
+  }
+}
