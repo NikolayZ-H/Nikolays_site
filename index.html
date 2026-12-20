@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-    <a class="skip-link" href="#main">К содержанию</a>
+    <a class="skip-link" href="#main" data-i18n="skip">К содержанию</a>
     <header class="site-header">
       <a class="brand" href="#top">
         <img src="assets/logo.svg" width="40" height="40" alt="">
@@ -19,10 +19,11 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="menu">
         Меню
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Разделы">
-        <a href="#studio">Студия</a>
-        <a href="#games">Игры</a>
+      <nav id="site-nav" class="site-nav" aria-label="Разделы" data-i18n-attr="aria-label:navLabel">
+        <a href="#studio" data-i18n="navStudio">Студия</a>
+        <a href="#games" data-i18n="navGames">Игры</a>
       </nav>
+      <button class="language-toggle" type="button" data-language-toggle aria-label="Switch language to English">EN</button>
     </header>
 
     <main id="main">
@@ -30,59 +31,59 @@
         <div class="hero-copy">
           <p class="eyebrow">Nikolay's Site</p>
           <h1>Northglass</h1>
-          <p class="lead">
+          <p class="lead" data-i18n="heroLead">
             Независимая студия разработки игр. Собираем небольшие миры
             с ясной формой и собственным характером.
           </p>
-          <a class="button" href="#games">К играм</a>
+          <a class="button" href="#games" data-i18n="heroButton">К играм</a>
         </div>
         <img class="hero-mark" src="assets/logo.svg" alt="">
       </section>
 
       <section class="panel" id="studio">
         <div class="section-heading">
-          <p class="eyebrow">Студия</p>
-          <h2>Делаем игры</h2>
+          <p class="eyebrow" data-i18n="studioEyebrow">Студия</p>
+          <h2 data-i18n="studioTitle">Делаем игры</h2>
         </div>
-        <p class="section-text">
+        <p class="section-text" data-i18n="studioText">
           Northglass придумывает, собирает и выпускает игры. Сначала появляется
           образ, затем рабочий прототип, и только после этого — публикация,
           которую можно открыть и скачать.
         </p>
         <ul class="steps">
           <li>
-            <h3>Образ</h3>
-            <p>Знак, настроение и короткое обещание игроку.</p>
+            <h3 data-i18n="step1Title">Образ</h3>
+            <p data-i18n="step1Text">Знак, настроение и короткое обещание игроку.</p>
           </li>
           <li>
-            <h3>Прототип</h3>
-            <p>Играбельная версия, в которой уже можно понять характер.</p>
+            <h3 data-i18n="step2Title">Прототип</h3>
+            <p data-i18n="step2Text">Играбельная версия, в которой уже можно понять характер.</p>
           </li>
           <li>
-            <h3>Релиз</h3>
-            <p>Сборка, которую можно забрать и запустить.</p>
+            <h3 data-i18n="step3Title">Релиз</h3>
+            <p data-i18n="step3Text">Сборка, которую можно забрать и запустить.</p>
           </li>
         </ul>
       </section>
 
       <section class="panel" id="games">
         <div class="section-heading">
-          <p class="eyebrow">Каталог</p>
-          <h2>Игры</h2>
+          <p class="eyebrow" data-i18n="catalogEyebrow">Каталог</p>
+          <h2 data-i18n="gamesTitle">Игры</h2>
         </div>
         <div class="games">
           <article class="game-card">
             <div class="gallery" data-gallery>
               <div class="slides">
-                <img class="slide" src="assets/games/game-z-1.svg" alt="Иллюстрация Game Z: светящийся знак над тёмным горизонтом">
-                <img class="slide" src="assets/games/game-z-2.svg" alt="Иллюстрация Game Z: геометрический зал со знаком Z" hidden>
+                <img class="slide" src="assets/games/game-z-1.svg" alt="Иллюстрация Game Z: светящийся знак над тёмным горизонтом" data-i18n-attr="alt:gameZAlt1">
+                <img class="slide" src="assets/games/game-z-2.svg" alt="Иллюстрация Game Z: геометрический зал со знаком Z" data-i18n-attr="alt:gameZAlt2" hidden>
               </div>
               <div class="gallery-bar">
-                <button type="button" data-prev aria-label="Предыдущий кадр Game Z">
+                <button type="button" data-prev aria-label="Предыдущий кадр Game Z" data-i18n-attr="aria-label:prevGameZ">
                   <span aria-hidden="true">‹</span>
                 </button>
                 <p class="gallery-status" aria-live="polite">1 / 2</p>
-                <button type="button" data-next aria-label="Следующий кадр Game Z">
+                <button type="button" data-next aria-label="Следующий кадр Game Z" data-i18n-attr="aria-label:nextGameZ">
                   <span aria-hidden="true">›</span>
                 </button>
               </div>
@@ -92,26 +93,26 @@
                 <img src="assets/games/game-z-logo.svg" width="48" height="48" alt="">
                 <h3>Game Z</h3>
               </div>
-              <p>
+              <p data-i18n="gameZText">
                 Первая опубликованная игра студии. Сборка и материалы проекта
                 лежат в репозитории на GitHub.
               </p>
-              <a class="button" href="https://github.com/NikolayZ-H/Game_z" target="_blank" rel="noopener noreferrer">Скачать</a>
+              <a class="button" href="https://github.com/NikolayZ-H/Game_z" target="_blank" rel="noopener noreferrer" data-i18n="download">Скачать</a>
             </div>
           </article>
 
           <article class="game-card">
             <div class="gallery" data-gallery>
               <div class="slides">
-                <img class="slide" src="assets/games/drift-1.svg" alt="Иллюстрация Drift Meridian: ночная трасса и след заноса">
-                <img class="slide" src="assets/games/drift-2.svg" alt="Иллюстрация Drift Meridian: дуга меридиана на тёмной карте" hidden>
+                <img class="slide" src="assets/games/drift-1.svg" alt="Иллюстрация Drift Meridian: ночная трасса и след заноса" data-i18n-attr="alt:driftAlt1">
+                <img class="slide" src="assets/games/drift-2.svg" alt="Иллюстрация Drift Meridian: дуга меридиана на тёмной карте" data-i18n-attr="alt:driftAlt2" hidden>
               </div>
               <div class="gallery-bar">
-                <button type="button" data-prev aria-label="Предыдущий кадр Drift Meridian">
+                <button type="button" data-prev aria-label="Предыдущий кадр Drift Meridian" data-i18n-attr="aria-label:prevDrift">
                   <span aria-hidden="true">‹</span>
                 </button>
                 <p class="gallery-status" aria-live="polite">1 / 2</p>
-                <button type="button" data-next aria-label="Следующий кадр Drift Meridian">
+                <button type="button" data-next aria-label="Следующий кадр Drift Meridian" data-i18n-attr="aria-label:nextDrift">
                   <span aria-hidden="true">›</span>
                 </button>
               </div>
@@ -121,7 +122,7 @@
                 <img src="assets/games/drift-logo.svg" width="48" height="48" alt="">
                 <h3>Drift Meridian</h3>
               </div>
-              <p>
+              <p data-i18n="driftText">
                 Ночная гонка вдоль светящегося меридиана. Проект в разработке,
                 сборка ещё не опубликована.
               </p>
@@ -132,15 +133,15 @@
           <article class="game-card">
             <div class="gallery" data-gallery>
               <div class="slides">
-                <img class="slide" src="assets/games/lantern-1.svg" alt="Иллюстрация Lantern Circuit: фонари на тёмной схеме">
-                <img class="slide" src="assets/games/lantern-2.svg" alt="Иллюстрация Lantern Circuit: цепочка зажжённых фонарей" hidden>
+                <img class="slide" src="assets/games/lantern-1.svg" alt="Иллюстрация Lantern Circuit: фонари на тёмной схеме" data-i18n-attr="alt:lanternAlt1">
+                <img class="slide" src="assets/games/lantern-2.svg" alt="Иллюстрация Lantern Circuit: цепочка зажжённых фонарей" data-i18n-attr="alt:lanternAlt2" hidden>
               </div>
               <div class="gallery-bar">
-                <button type="button" data-prev aria-label="Предыдущий кадр Lantern Circuit">
+                <button type="button" data-prev aria-label="Предыдущий кадр Lantern Circuit" data-i18n-attr="aria-label:prevLantern">
                   <span aria-hidden="true">‹</span>
                 </button>
                 <p class="gallery-status" aria-live="polite">1 / 2</p>
-                <button type="button" data-next aria-label="Следующий кадр Lantern Circuit">
+                <button type="button" data-next aria-label="Следующий кадр Lantern Circuit" data-i18n-attr="aria-label:nextLantern">
                   <span aria-hidden="true">›</span>
                 </button>
               </div>
@@ -150,11 +151,11 @@
                 <img src="assets/games/lantern-logo.svg" width="48" height="48" alt="">
                 <h3>Lantern Circuit</h3>
               </div>
-              <p>
+              <p data-i18n="lanternText">
                 Головоломка, в которой фонари замыкают цепь света. Проект в
                 разработке, сборка ещё не опубликована.
               </p>
-              <button class="button" type="button" disabled>Скоро</button>
+              <button class="button" type="button" disabled data-i18n="comingSoon">Скоро</button>
             </div>
           </article>
         </div>
@@ -162,7 +163,7 @@
     </main>
 
     <footer class="site-footer">
-      <p>Northglass · Nikolay's Site · <span data-year>2026</span></p>
+      <p><span data-i18n="footer">Northglass · Nikolay's Site</span> · <span data-year>2026</span></p>
     </footer>
     <script src="js/main.js"></script>
   </body>
